@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { generate } from './build.mjs';
+const source = readFileSync(new URL('history.md', import.meta.url), 'utf8');
+const original = generate(source);
+assert.equal(original.rows.length, 5);
+assert.ok(original.rows.every(row => Object.keys(row.locales).join(',') === 'ko,en,ja'));
+assert.deepEqual(generate(source), original);
+assert.ok(generate(source.replace('Starting point and user problem', 'Changed title')).html.includes('Changed title'));
+assert.throws(() => generate(source.replace(/^### ja \| .*\n.*\n/m, '')));
+assert.throws(() => generate(source.replace('Starting point and user problem', '<script>')));
+assert.throws(() => generate(source.replace('## E02', '## E01')));
+console.log('7/7 assertions passed');
