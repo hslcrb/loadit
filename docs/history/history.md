@@ -1,4 +1,4 @@
-# Loadit — integrated history / 統合開発記
+# Loadit · integrated history / 統合開発記
 
 ## E01
 ### ko | 출발점과 사용자 문제
