@@ -3,7 +3,7 @@
 > **파일은 빠르게, 웹사이트는 오래.**  
 > 일반 파일 다운로드, 선택한 텍스트의 빠른 저장, 여러 웹페이지의 단일 HTML 아카이빙을 **하나의 Chrome 확장프로그램**으로 묶은 프로젝트입니다.
 
-[개발기 전체 보기](docs/DEVELOPMENT_LOG.ko.md) · [구현 커밋](https://github.com/hslcrb/loadit/commit/7042099b664d1a93ccf25ea87eb7e184063dbc58)
+[개발기 전체 보기](docs/DEVELOPMENT_LOG.ko.md) · [한·영·일 통합 개발기](docs/history/history.md) · [구현 커밋](https://github.com/hslcrb/loadit/commit/7042099b664d1a93ccf25ea87eb7e184063dbc58)
 
 **현재 버전:** `0.2.0` · **개발 단계:** 초기 기능 구현 / 종단간 실사용 검증 이전 · **문서 기준일:** 2026-11-21 (KST)
 
